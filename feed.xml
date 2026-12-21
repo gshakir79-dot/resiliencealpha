@@ -7,6 +7,14 @@
     <language>en</language>
     <atom:link href="https://resiliencealpha.com/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>The Senate Passed the Chip Bill Unanimously. ASML Was Not in the Room.</title>
+      <link>https://resiliencealpha.com/issue-70.html</link>
+      <guid>https://resiliencealpha.com/issue-70.html</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Silicon Sovereignty</category>
+      <description>The Senate passed S. 6088, the Export Controls Modernization Act, by unanimous consent on December 20, bundling the AI Overwatch, Chip Security and MATCH Acts. The House votes on December 21. For ASML, the MATCH Act 90 day review of chokepoint tools, including DUV immersion lithography, is the line that matters.</description>
+    </item>
+    <item>
       <title>One Mine in Brazil, Sold for 15 Years, Is Now on the Tariff Table</title>
       <link>https://resiliencealpha.com/issue-69.html</link>
       <guid>https://resiliencealpha.com/issue-69.html</guid>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 18 Nov 2026 07:00:00 -0500</pubDate>
       <category>Silicon Sovereignty</category>
       <description>BIS released an interim final rule on November 16, 2026 requiring a licence for chips sent to data centres that give China-headquartered firms more than 12,000,000 TPP, and for advanced chip shipments to Singapore, Malaysia, Thailand, Indonesia and Brazil.</description>
-    </item>
-    <item>
-      <title>1.28 Billion Euros for the Eyes of the Missile</title>
-      <link>https://resiliencealpha.com/issue-40.html</link>
-      <guid>https://resiliencealpha.com/issue-40.html</guid>
-      <pubDate>Tue, 17 Nov 2026 07:00:00 -0500</pubDate>
-      <category>Defense Industrial</category>
-      <description>ASELSAN disclosed on November 16, 2026 contracts worth 1,281,101,744 euros with ROKETSAN for missile data link and seeker systems. The filing names no missile, no quantity and no delivery date.</description>
     </item>
     
 </channel>
